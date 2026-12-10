@@ -2,6 +2,7 @@ services:
   - type: web
     name: whatsapp-mpesa-bot
     runtime: node
+    rootDir: wa
     plan: starter          # paid, so it never sleeps
     region: frankfurt
     numInstances: 1        # orders are in memory, so keep exactly one
